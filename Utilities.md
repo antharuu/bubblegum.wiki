@@ -50,20 +50,6 @@ Exemple:
 <div _margin="10">Margin 10</div>
 ```
 
-Results:
-
-<div _bg='muted' _padding='2' _round _margin="0">Margin 0</div>
-<div _bg='muted' _padding='2' _round _margin="1">Margin 1</div>
-<div _bg='muted' _padding='2' _round _margin="2">Margin 2</div>
-<div _bg='muted' _padding='2' _round _margin="3">Margin 3</div>
-<div _bg='muted' _padding='2' _round _margin="4">Margin 4</div>
-<div _bg='muted' _padding='2' _round _margin="5">Margin 5</div>
-<div _bg='muted' _padding='2' _round _margin="6">Margin 6</div>
-<div _bg='muted' _padding='2' _round _margin="7">Margin 7</div>
-<div _bg='muted' _padding='2' _round _margin="8">Margin 8</div>
-<div _bg='muted' _padding='2' _round _margin="9">Margin 9</div>
-<div _bg='muted' _padding='2' _round _margin="10">Margin 10</div>
-
 You can precise the direction with the first letter prefix
 
 Exemple:
