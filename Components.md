@@ -1,10 +1,5 @@
 ## Alert
 
-<style>
-html{
-color: pink !important;
-}
-</style>
 
 Alerts are a good way to highlight a message.
 
