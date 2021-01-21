@@ -20,3 +20,13 @@ Basic size is 100%, but limited to 1280px, but you can remove this limitation by
 |         | limited 1280px width |
 | limited | limited 1280px width |
 | full    | full width           |
+
+## Row
+
+Rows, are simply flexboxes with a basic configuration
+
+```html
+<div _row></div>
+```
+
+Rows cant have any values
