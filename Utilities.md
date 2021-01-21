@@ -61,12 +61,6 @@ Exemple:
 <div _margin="b-5">Margin bottom 5</div>
 ```
 
-<div _bg="muted" _padding="2" _round _margin="l-5">Margin left 5</div>
-<div _bg="muted" _padding="2" _round _margin="t-5">Margin top 5</div>
-<div _bg="muted" _padding="2" _round _margin="r-5">Margin right 5</div>
-<div _bg="muted" _padding="2" _round _margin="b-5">Margin bottom 5</div>
-</br>
-
 | Value    | Description                        |
 | -------- | ---------------------------------- |
 | 0..10    | 0 through 10 (or logic limitation) |
@@ -141,15 +135,6 @@ Exemples:
 <p _font="h5">I'm a header 5 too</p>
 ```
 
-Result:
-
-<h1>I'm a header 1</h1>
-<p _font="h1">I'm a header 1 too</p>
-<h3>I'm a header 3</h3>
-<p _font="h3">I'm a header 3 too</p>
-<h5>I'm a header 5</h5>
-<p _font="h5">I'm a header 5 too</p>
-
 | Value  | Description   |
 | ------ | ------------- |
 | h1..h6 | Header 1 to 6 |
@@ -167,16 +152,6 @@ You can change the text alignement
 
 <p _font="justify">I'm a justify text</p>
 ```
-
-Result:
-
-<p _font="left">I'm a left text</p>
-
-<p _font="right">I'm a right text</p>
-
-<p _font="center">I'm a centered text</p>
-
-<p _font="justify">I'm a justify text</p>
 
 | Value   | Description             |
 | ------- | ----------------------- |
@@ -200,14 +175,6 @@ You can change the text transform
 <!-- can use cap, capital and capitalize -->
 ```
 
-Result:
-
-<p _font="upper">I'm a uppercase text</p>
-
-<p _font="lower">I'm a lowercase text</p>
-
-<p _font="capitalize">I'm a capitalized text</p>
-
 | Value                    | Description                    |
 | ------------------------ | ------------------------------ |
 | upper, uppercase         | upper text transformation      |
@@ -227,16 +194,6 @@ You can change the font weight
 
 <p _font="normal">I'm a light text</p>
 ```
-
-Result:
-
-<p _font="bold">I'm a bold text</p>
-
-<p _font="bolder">I'm a bolder text</p>
-
-<p _font="lighter">I'm a light text</p>
-
-<p _font="normal">I'm a light text</p>
 
 | Value   | Description         |
 | ------- | ------------------- |
